@@ -1,0 +1,6 @@
+{
+  "name": "PawTrail",
+  "description": "Aplikacja PWA do śledzenia spacerów z psem: mapa GPS na żywo, licznik kroków, zdjęcia na trasie, statystyki i animowana powtórka tras.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
